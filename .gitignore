@@ -1,0 +1,48 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual envs
+venv/
+.env/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+
+# Keep data out of the repo
+data/
+
+# Ignore big artifacts anywhere
+*.zip
+*.pt
+*.pth
+*.h5
+*.ckpt
+*.tar
+*.tar.gz
+*.npz
+
+# By default ignore everything in eval
+eval/**
+
+# …but allow common light outputs inside eval (plots/metrics/docs)
+!eval/**/*.png
+!eval/**/*.jpg
+!eval/**/*.jpeg
+!eval/**/*.svg
+!eval/**/*.csv
+!eval/**/*.json
+!eval/**/*.txt
+!eval/**/*.md
+!eval/**/*.pdf
+
+# Large data and binaries
+data/
+venv/
+*.pt
+*.csv
+*.dylib
